@@ -1,0 +1,145 @@
+bbody {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Navigation Bar */
+nav {
+  background-color: #2c5b8a;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  
+  height: auto;
+}
+
+.sidebar {
+  background-color: #2c5b8a;
+  color: white;
+  width: 30%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.profile-img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 20px auto;
+}
+
+.main {
+  background-color: #ffffff;
+  padding: 30px;
+  width: 70%;
+  box-sizing: border-box;
+}
+
+/* Headings */
+h1 {
+  color: #2c5b8a;
+  padding-bottom: 10px;
+  text-align: center;
+  border-bottom: 2px solid #2c5b8a;
+}
+
+h3 {
+  color: #fff;
+  border-bottom: 1px solid white;
+  padding-bottom: 5px;
+}
+
+/* Lists and Text */
+ul {
+  list-style-type: square;
+  margin-left: 25px;
+}
+
+p, li {
+  line-height: 1.6;
+}
+
+/* Timeline Layout (Education) */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 150px auto;
+  align-items: start;
+  gap: 15px;
+}
+
+.year {
+  font-weight: bold;
+  color: #333;
+}
+
+.desc p {
+  margin: 3px 0;
+}
+
+/* Button */
+button {
+  background-color: grey;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  margin-top: 15px;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #1e3f63;
+}
+
+button a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar, .main {
+    width: 100%;
+  }
+
+  .profile-img {
+    width: 150px;
+    height: 150px;
+  }
+
+  nav a {
+    display: block;
+    margin: 8px 0;
+  }
+
+  .timeline-item {
+    grid-template-columns: 100px auto;
+  }
+}
